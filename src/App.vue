@@ -146,5 +146,15 @@ const handleLogout = async () => {
       <ProductsView v-else-if="activeTab === 'products' && isAdmin" />
       <ReportsView v-else-if="activeTab === 'reports' && isAdmin" />
     </main>
+    <footer
+      class="bg-white border-t border-slate-200 py-4 px-4 text-center text-xs text-slate-500 mt-10 print:hidden"
+    >
+      <p>
+        &copy; {{ new Date().getFullYear() }}
+        <span class="font-semibold text-slate-700">POS Toko Serba 35K</span> •
+        Dibuat oleh
+        <span class="font-bold text-emerald-600">Rafi Sasputra</span>
+      </p>
+    </footer>
   </div>
 </template>
