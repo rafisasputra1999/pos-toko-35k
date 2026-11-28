@@ -505,7 +505,7 @@ const rp = (n) => Number(n || 0).toLocaleString("id-ID");
         <div class="text-center mb-4 print:hidden">
           <CheckCircle2 class="w-12 h-12 text-emerald-600 mx-auto" />
           <h3 class="font-bold text-slate-800 mt-2">Transaksi Berhasil!</h3>
-          <p class="text-xs text-slate-500">Stok barang otomatis berkurang</p>
+          <p class="text-xs text-slate-500">Terimaksih sudaj berbelanja di Suryamode Payakumbuh</p>
         </div>
 
         <!-- Isi Struk -->
