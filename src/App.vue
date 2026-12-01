@@ -14,7 +14,7 @@ import {
 } from "lucide-vue-next";
 
 // Ganti dengan email akun Admin Anda
-const ADMIN_EMAIL = "rafisasputra99@gmail.com";
+const ADMIN_EMAIL = "admin@toko35k.com";
 
 const session = ref(null);
 const authLoading = ref(true);
